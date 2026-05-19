@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="660.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo3.FixedScheduleController">
+   <children>
+      <ScrollPane layoutX="4.0" layoutY="4.0" prefHeight="510.0" prefWidth="496.0" AnchorPane.leftAnchor="40.0">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="740.0" prefWidth="915.0">
+               <children>
+                  <ImageView fitHeight="730.0" fitWidth="800.0" layoutX="2.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="115.0" AnchorPane.topAnchor="0.0">
+                     <image>
+                        <Image url="@Schedule1.jpg" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+        </content>
+      </ScrollPane>
+      <Button fx:id="fixedBackButton" layoutX="14.0" layoutY="531.0" mnemonicParsing="false" onAction="#fixedBackButtonOnAction" text="&lt;--">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
